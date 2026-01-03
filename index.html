@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Integration Demo</title>
+
+    <!-- Document-level (Internal) CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .internal {
+            color: blue;
+            font-size: 20px;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 style="color: red; text-align: center;">
+        Inline CSS Example
+    </h1>
+
+    <p class="internal">
+        This paragraph is styled using Document-level (Internal) CSS.
+    </p>
+
+    <p class="external">
+        This paragraph is styled using External CSS.
+    </p>
+
+</body>
+</html>
